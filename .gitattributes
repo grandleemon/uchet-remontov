@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.1CD binary
+*.cf binary
+*.cfe binary
+*.dt binary
+*.epf binary
+*.erf binary
