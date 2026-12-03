@@ -1,0 +1,31 @@
+# Информационные базы
+*.1CD
+*.cfl
+*.lgd
+*.lgf
+*.lgp
+*.lck
+1Cv8Log/
+1Cv8tmp/
+
+# Выгрузки
+*.cf
+*.cfe
+*.dt
+*.epf
+*.erf
+
+# EDT
+.metadata/
+bin/
+*.lock
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Отчёты тестов
+tests-report/
+*.xml.report
